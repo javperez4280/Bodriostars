@@ -627,8 +627,8 @@ const PORTADAS = {};
    Para que la app abra el sitio a pantalla completa (sin barra de navegador),
    Android pide este archivo con la huella de la firma de la app.
    Cuando tengamos la huella SHA-256, va acá adentro de HUELLAS. */
-const APP_ANDROID = 'dev.workers.javierperez4280.bodriostars';
-const HUELLAS = [];
+const APP_ANDROID = 'dev.workers.javierperez4280.bodriostars.twa';
+const HUELLAS = ['13:C0:93:ED:05:3A:2D:B8:4A:10:54:DA:0F:18:C3:2D:C1:22:62:D0:A0:A3:D0:F5:39:0A:DF:64:BB:97:5E:6B'];
 
 const assetlinks = () => JSON.stringify(HUELLAS.map(h => ({
   relation: ['delegate_permission/common.handle_all_urls'],
